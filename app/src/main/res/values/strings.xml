@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">ParkingLocator</string>
+    <string name="select_machine_type">Select Machine Type</string>
+    <string name="search_parking">Search Parking</string>
+    <string name="enter_location">Enter Location</string>
+    <string name="search">SEARCH</string>
+    <string name="find_parking">FIND PARKING</string>
+    <string name="scanning_for_location">Scanning for location...</string>
+    <string name="vehicle_icon">Vehicle Icon</string>
+    <string name="onboarding_title_1">Find Parking Anywhere</string>
+    <string name="onboarding_desc_1">Locate the best parking spots for your vehicle in seconds using real-time data.</string>
+    <string name="onboarding_title_2">Multiple Vehicle Types</string>
+    <string name="onboarding_desc_2">Whether you have a Car, SUV, or Rikshaw, we\'ve got you covered.</string>
+    <string name="onboarding_title_3">Smart Navigation</string>
+    <string name="onboarding_desc_3">Navigate directly to your chosen spot with our integrated map system.</string>
+    <string name="get_started">GET STARTED</string>
+    <string name="next">NEXT</string>
+    <string name="skip">SKIP</string>
+</resources>
