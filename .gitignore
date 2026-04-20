@@ -13,3 +13,9 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Signing files
+app/key
+
+# Release builds
+app/release/
